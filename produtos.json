@@ -1,0 +1,17 @@
+{
+  "atualizado": "2026-12-18",
+  "produtos": [
+    { "id": "kit-reveillon-dourado", "nome": "Kit réveillon dourado com cortinas e balões 2027", "gancho": "Monta o painel da virada na parede da sala", "categorias": ["reveillon"], "img": "img/kitfesta.webp", "link": "https://meli.la/1ftBtTB", "postado": "2026-12-18" },
+    { "id": "projetor-astronauta", "nome": "Projetor astronauta de galáxia com controle", "gancho": "Estrelas e nebulosa no teto do quarto", "categorias": ["tech", "presentes"], "img": "img/lumastro.webp", "link": "https://meli.la/1xFkz8w", "postado": "2026-12-18" },
+    { "id": "luminaria-capivara", "nome": "Luminária de capivara que muda de cor", "gancho": "Recarrega no USB e desliga sozinha", "categorias": ["presentes", "tech"], "img": "img/capivara.webp", "link": "https://meli.la/2KHatvB", "postado": "2026-12-18" },
+    { "id": "cordao-luz-30m", "nome": "Cordão de luz de 30 metros que pode molhar", "gancho": "Dá pra cobrir a fachada inteira", "categorias": ["reveillon", "natal"], "img": "img/cordao.webp", "link": "https://meli.la/1Cs1QRh", "postado": "2026-12-18" },
+    { "id": "vestido-branco", "nome": "Vestido branco longo com fenda", "gancho": "Pra passar a virada de branco", "categorias": ["reveillon"], "img": "img/vestido.webp", "link": "https://meli.la/25rJ4fq", "postado": "2026-12-18" },
+    { "id": "balao-2027", "nome": "Balões gigantes 2027 dourados de 75 cm", "gancho": "O 2027 que vai aparecer em todas as fotos", "categorias": ["reveillon"], "img": "img/balaogigante.webp", "link": "https://meli.la/2z7fgj6", "postado": "2026-12-18" },
+    { "id": "painel-natal-baloes", "nome": "Painel de Natal com cortinas e balões", "gancho": "O cantinho das fotos da ceia", "categorias": ["natal"], "img": "img/baloes.webp", "link": "https://meli.la/1zpKfRi", "postado": "2026-12-18" },
+    { "id": "arvore-180", "nome": "Árvore de Natal de 1,80 m com 627 galhos", "gancho": "Cheia e alta, pra sala inteira", "categorias": ["natal"], "img": "img/arvore.webp", "link": "https://meli.la/1DCwsnK", "postado": "2026-12-18" },
+    { "id": "arvore-inflavel", "nome": "Árvore inflável de 1,25 m com Papai Noel e rena", "gancho": "Decoração grande pro quintal ou pra sala", "categorias": ["natal", "presentes"], "img": "img/inflavel.webp", "link": "https://meli.la/1CJejCZ", "postado": "2026-12-18" },
+    { "id": "projetor-natal", "nome": "Projetor de LED com desenhos de Natal", "gancho": "Decora a parede ou a fachada sem pendurar nada", "categorias": ["natal", "tech"], "img": "img/projetor.webp", "link": "https://meli.la/2LVk6br", "postado": "2026-12-18" },
+    { "id": "trem-natal", "nome": "Trem de Natal com trilho", "gancho": "Monta em pista oval ou redonda", "categorias": ["natal", "presentes"], "img": "img/trem.webp", "link": "https://meli.la/2ZsGy91", "postado": "2026-12-18" },
+    { "id": "cascata-400-leds", "nome": "Cascata de 400 LEDs com 10 metros", "gancho": "Luz branca quente na janela ou na varanda", "categorias": ["natal"], "img": "img/cascata.webp", "link": "https://meli.la/1hVweEC", "postado": "2026-12-18" }
+  ]
+}
