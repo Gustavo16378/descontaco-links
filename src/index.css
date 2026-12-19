@@ -34,9 +34,11 @@ body {
 .trilho { scrollbar-width: none; }
 .trilho::-webkit-scrollbar { display: none; }
 
-:focus-visible {
-  outline: 3px solid var(--color-laranja);
-  outline-offset: 3px;
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-laranja);
+    outline-offset: 3px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
