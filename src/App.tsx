@@ -38,16 +38,16 @@ export default function App() {
       <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8 md:py-6">
         <a
           href="/"
-          className="font-titulo text-[30px] leading-none text-laranja-texto italic md:text-[38px]"
+          className="inline-flex min-h-11 items-center font-titulo text-[30px] leading-none text-laranja-texto italic md:text-[38px]"
           style={{ fontWeight: 900 }}
         >
           descontaço
         </a>
-        <nav aria-label="Redes do Descontaço" className="flex gap-5 text-sm font-semibold md:text-base">
-          <a href={INSTAGRAM} target="_blank" rel="noopener" className="hover:text-laranja-texto">
+        <nav aria-label="Redes do Descontaço" className="-mr-3 flex text-sm font-semibold md:text-base">
+          <a href={INSTAGRAM} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center px-3 hover:text-laranja-texto">
             Instagram
           </a>
-          <a href={TIKTOK} target="_blank" rel="noopener" className="hover:text-laranja-texto">
+          <a href={TIKTOK} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center px-3 hover:text-laranja-texto">
             TikTok
           </a>
         </nav>
@@ -105,12 +105,7 @@ export default function App() {
         <p className="mt-2">
           Atualizado em {catalogo.atualizado.split('-').reverse().join('/')}
         </p>
-        <p className="mt-4 font-semibold text-tinta">
-          Desenvolvido por{' '}
-          <a href="https://gustavodev.dev" target="_blank" rel="noopener" className="underline-offset-2 hover:underline">
-            GDEV TECH
-          </a>
-        </p>
+
       </footer>
     </div>
   )
