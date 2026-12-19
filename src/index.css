@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tinta: #1A1410;
+  --color-suave: #6B5E52;
+  --color-areia: #F3EFEA;
+  --color-laranja: #FF7A00;
+  --color-laranja-texto: #C24E00;
+  --color-amarelo: #FFC21A;
+  --font-titulo: "Barlow Condensed", system-ui, sans-serif;
+  --font-texto: "Archivo", system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--color-laranja) var(--color-areia);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  color: var(--color-tinta);
+  font-family: var(--font-texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* barra de rolagem da página nas cores da etiqueta */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--color-areia); }
+::-webkit-scrollbar-thumb { background: var(--color-laranja); border-radius: 999px; border: 2px solid var(--color-areia); }
+
+/* prateleiras rolam pro lado sem barra aparecendo */
+.trilho { scrollbar-width: none; }
+.trilho::-webkit-scrollbar { display: none; }
+
+:focus-visible {
+  outline: 3px solid var(--color-laranja);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
